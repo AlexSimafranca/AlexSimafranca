@@ -5,7 +5,7 @@ I'm a software developer and interdisciplinary electronics researcher with a bac
     alt="AlexSimafranca's GitHub Contribution Stats"
     src="https://github-readme-stats-sigma-three-28.vercel.app/api?username=AlexSimafranca&count_private=true&show_icons=true&show=reviews&hide=stars,issues&hide_rank=true" 
 />
-<img align="left" width="250px" 
+<img align="left" width="300px" 
     alt="AlexSimafranca's GitHub Language Stats" 
     src="https://github-readme-stats-sigma-three-28.vercel.app/api/top-langs/?username=AlexSimafranca&count_private=true&layout=compact&size_weight=0.4&count_weight=0.6&langs_count=10" 
 />
